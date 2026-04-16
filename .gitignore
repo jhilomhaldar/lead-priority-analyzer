@@ -1,0 +1,106 @@
+# ========================
+
+# OS Files
+
+# ========================
+
+.DS_Store
+Thumbs.db
+
+# ========================
+
+# IDE / Editor
+
+# ========================
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+
+# Logs
+
+# ========================
+
+*.log
+logs/
+storage/logs/
+
+# ========================
+
+# Cache / Temp
+
+# ========================
+
+tmp/
+temp/
+cache/
+*.cache
+
+# ========================
+
+# Environment / Config
+
+# ========================
+
+.env
+.env.*
+config/local.php
+config/*.local.php
+
+# ========================
+
+# Composer
+
+# ========================
+
+vendor/
+
+# Keep composer files
+
+!composer.json
+!composer.lock
+
+# ========================
+
+# Uploads / Generated Files
+
+# ========================
+
+uploads/
+public/uploads/
+storage/
+exports/
+*.csv
+*.xlsx
+*.pdf
+
+# ========================
+
+# Node (if added later)
+
+# ========================
+
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ========================
+
+# Testing / Debug
+
+# ========================
+
+*.sql
+dump.sql
+
+# ========================
+
+# Misc
+
+# ========================
+
+*.bak
+*.swp
